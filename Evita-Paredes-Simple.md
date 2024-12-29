@@ -9,6 +9,10 @@ En esta página veremos las características a llevar a cabo en simulink y en nu
 4. Creación del Modelo completo: <br /> <br />
 ![Imagen_Modelo](https://github.com/user-attachments/assets/86e12c81-e410-4af4-abd6-8c25cf044881) <br /> <br /> 
 5. Demostración del funcionamiento: <br /> <br /> 
+
+https://github.com/user-attachments/assets/4456f1a1-61f3-4362-a520-07465dd4de8a
+
+
 <video width="640" height="360" controls>
   <source src="https://github.com/user-attachments/assets/48aca0f8-2f97-4c9a-a972-2ffb7836972b" type="video/mp4">
   Tu navegador no soporta videos HTML5. <a href="https://github.com/user-attachments/assets/48aca0f8-2f97-4c9a-a972-2ffb7836972b">Haz clic aquí para descargar el video.</a>
