@@ -7,7 +7,11 @@ Los pines 9 y 11 se encargan de alimentar los pines del motor cuando se trate de
 Sin embargo, cuando queramos ir marcha atrás (para hacer que un motor DC cambie el sentido de giro debemos solamente de invertir la corriente de los polos, es decir, la patilla que usábamos como positivo, ahora la usamos como negativo y la que usábamos como negativa, ahora la usamos como positiva) usaremos los pines 10 y 12. Como en los pines positivos, se filtra mediante un bloque que solo entren los valores negativos desde 0 a -255. Además, como a un motor DC no se le dan valores negativos, tenemos un bloque que hace que el valor que ha pasado negativo se convierta en positivo, dejándolo totalmente preparado para que sea introducido en el motor. <br /> <br />
 2. Subsistema de Leds: <br /> <br />
 ![Imagen_Subs_Leds](https://github.com/user-attachments/assets/73f58ed5-cb3a-40c2-8a74-f6108cefdce6) <br /> <br />
-Este subsistema nos permite conocer el estado de los SONAR. Existen 4 estados, cada estado lo asociamos a un color. 
+Este subsistema nos permite conocer el estado de los SONAR. Existen 4 estados, cada estado lo asociamos a un color. <br />
+> Color Verde: indica que ambos sonar marcan una distancia mayor a 30 (este valor es  variable pero para mi robot es adecuado), significando que ambos están libres de ocupación. <br />
+> Color Azul: indica que el SONAR derecho está detectando un objeto a menos de 30 cm, indicando que esta no está libre de ocupación y que habrá que realizar un giro a la izquierda. <br />
+> 
+
 
 3. Susbistema de Lógica Evita Paredes: <br /> <br />
 ![Imagen_Subs_Logica](https://github.com/user-attachments/assets/e647bf35-3257-45f0-b613-03c799f0f02d)
