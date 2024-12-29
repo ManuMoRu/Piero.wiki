@@ -9,9 +9,9 @@ Una vez aclarada esta parte, comenzamos con la construcción.
 <img src="https://github.com/user-attachments/assets/ddcb8578-448d-481c-9ad3-48a4b3b238ab" alt="Imagen del Recipiente que he usado con la correspondiente firma" width="400"> 
 <img src="https://github.com/user-attachments/assets/1107a930-9e8a-4f0b-a402-34d237956a38" alt="Imagen Ruedas colocadas y driver por arriba" width="400">  <br /> <br />
 3. Luego, se hicieron los agujeros para los sonar y para colocar el voltímetro, y se metieron los cables de los motores por dentro. Quedando el siguiente resultado: <br /> <br />
-<img src="https://github.com/user-attachments/assets/b5b54094-0264-4cef-ba38-16b8a3892c75" alt="Imagen con voltímetro, sonar e interruptor" width="200">
-<img src="https://github.com/user-attachments/assets/2952f63f-821c-4763-b2a0-2f734f44d8db" alt="Imagen Por Delante" width="200">  
-<img src="https://github.com/user-attachments/assets/dad67da1-8406-418a-afe8-9d310ef686c5" alt="Imagen Por Detrás" width="200"> <br /> <br />
+<img src="https://github.com/user-attachments/assets/b5b54094-0264-4cef-ba38-16b8a3892c75" alt="Imagen con voltímetro, sonar e interruptor" width="250">
+<img src="https://github.com/user-attachments/assets/2952f63f-821c-4763-b2a0-2f734f44d8db" alt="Imagen Por Delante" width="250">  
+<img src="https://github.com/user-attachments/assets/dad67da1-8406-418a-afe8-9d310ef686c5" alt="Imagen Por Detrás" width="250"> <br /> <br />
 4. Más tarde, ya terminé de recibir los componentes restantes y comencé a realizar alguna prueba. Tras los ensayos, decidí realizar algunas modificaciones de los pasos anteriores: <br />
 &emsp;a) Correción de los agujeros para los SONAR debido a que en un principio no compré el modelo US-016 (estos son mas pequeños que los MC-SR04). Se ha colocado un pequeño adhesivo para asegurar que están fijos ya que ha sido necesario ampliar los huecos ya que la distancia entre el emisor y el receptor es menor en este modelo de SONAR.  <br /> <br />
 <img src="https://github.com/user-attachments/assets/5699cb17-26ed-4524-8f16-f490ffbe08ad" alt="Imagen SONAR Corregido" width="400"> <br /> <br />
