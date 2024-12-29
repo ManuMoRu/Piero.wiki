@@ -9,7 +9,11 @@ En esta página veremos las características a llevar a cabo en simulink y en nu
 4. Creación del Modelo completo: <br /> <br />
 ![Imagen_Modelo](https://github.com/user-attachments/assets/86e12c81-e410-4af4-abd6-8c25cf044881) <br /> <br /> 
 5. Demostración del funcionamiento: <br /> <br /> 
-![Vídeo_Evita_Paredes_1](https://github.com/user-attachments/assets/48aca0f8-2f97-4c9a-a972-2ffb7836972b) <br /> <br /> 
+<video width="640" height="360" controls>
+  <source src="https://github.com/user-attachments/assets/48aca0f8-2f97-4c9a-a972-2ffb7836972b" type="video/mp4">
+  Tu navegador no soporta videos HTML5. <a href="https://github.com/user-attachments/assets/48aca0f8-2f97-4c9a-a972-2ffb7836972b">Haz clic aquí para descargar el video.</a>
+</video>
+
 En este vídeo, aún no tenía el led por lo que no use el subsistema led, además, tampoco tenía los sensores SONAR adecuados ya que en el momento del vídeo tenía los HC-SR04. Muestra un funcionamiento bastante correcto durante todo el vídeo quitando ese instante al final en el que la rueda roza un poco con la roda pies, pero que aún así, es capaz de sobreponerse a ello. 
 
 
