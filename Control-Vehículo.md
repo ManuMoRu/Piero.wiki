@@ -8,6 +8,13 @@
 ![Imagen Modelo Completo Con StateFlow](https://github.com/user-attachments/assets/1f72c92e-cc1d-4a70-b453-fc759f406d17)
 ![Imagen Test Para PD orientacion](https://github.com/user-attachments/assets/41c24970-c953-4534-9d68-d0468bf2e59b)
 ![Resultado PD ante consigna pi/2](https://github.com/user-attachments/assets/1e4dcea5-1b0b-4047-a15b-3d2d6e6836f5)
+![Pure Pursuit con Orientación](https://github.com/user-attachments/assets/11d55b71-1539-4711-b200-ca8c7967805f)
+![Resultado Pure Pursuit con Orientación](https://github.com/user-attachments/assets/487e4c00-3c71-46dc-9aa9-11bc0fcf010b)
+![Pure Pursuit con W](https://github.com/user-attachments/assets/63184f97-afe3-4076-a445-c08920a1b8f6)
+![Resultado Pure Pursuit con W](https://github.com/user-attachments/assets/3bb60482-5427-4013-8a60-5e990d9287f3)
+
+
+
 
 
 
