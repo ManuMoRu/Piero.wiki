@@ -1,5 +1,10 @@
-![Imagen Control Vehículo](https://github.com/user-attachments/assets/45426349-f143-4208-953f-f300ec6fe977)
-![imagen MCI](https://github.com/user-attachments/assets/c02ca8f0-71e2-47b9-a62e-71205e1aed36)
+# Modelo Cinemático con control de Velocidad Angular
+Para comenzar, debemos de presentar el modelo que usaremos para que nuestro robot pueda ser controlado según a nuestra voluntad. El esquema es le siguiente: <br />  
+![Imagen Control Vehículo](https://github.com/user-attachments/assets/45426349-f143-4208-953f-f300ec6fe977) <br /> <br />
+En un primer instante hemos puesto como entrada unos valores constantes para la velocidad lineal y angular, más tarde, colocaremos distintos métodos para 
+poder realizar nuestras trayectorias, pero todas ellas tendrán como base este modelo. Comencemos con la descripción de las distintas partes: <br /> 
+![imagen MCI](https://github.com/user-attachments/assets/c02ca8f0-71e2-47b9-a62e-71205e1aed36) <br /> <br />
+j
 ![Imagen MCD](https://github.com/user-attachments/assets/7c3e3111-d52b-4375-be5b-3c7e8351f904)
 ![Imagen Odometría](https://github.com/user-attachments/assets/63fac62b-681d-429d-a780-7350b2c588c6)
 ![Imagen Variable d](https://github.com/user-attachments/assets/3244dbf7-97a6-4ee8-8379-f2b8acd4685a)
