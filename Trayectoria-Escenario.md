@@ -2,7 +2,7 @@
 Para comenzar, debemos de presentar el modelo que usaremos para que nuestro robot pueda ser controlado según a nuestra voluntad. El esquema es le siguiente: <br />  
 ![Imagen Control Vehículo](https://github.com/user-attachments/assets/45426349-f143-4208-953f-f300ec6fe977) <br /> <br />
 En un primer instante hemos puesto como entrada unos valores constantes para la velocidad lineal y angular, más tarde, colocaremos distintos métodos para 
-poder realizar nuestras trayectorias, pero todas ellas tendrán como base este modelo. Comencemos con la descripción de las distintas partes: <br /> 
+poder realizar nuestras trayectorias, pero todas ellas tendrán como base este modelo. Comencemos con la descripción de las distintas partes: <br /> <br />
 ![imagen MCI](https://github.com/user-attachments/assets/c02ca8f0-71e2-47b9-a62e-71205e1aed36) <br /> <br />
 j
 ![Imagen MCD](https://github.com/user-attachments/assets/7c3e3111-d52b-4375-be5b-3c7e8351f904)
