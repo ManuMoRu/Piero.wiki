@@ -20,10 +20,11 @@ https://github.com/user-attachments/assets/0e2b853a-c042-41aa-8caa-0eae7ec17f4d
 <br /> <br />
 Podemos ver que realiza un buen desempeño para la tarea que se exige. Visto esto, podemos pasar a realizar la trayectoria con escenario: <br /> <br />
 ![Imagen Trayectoria con Scenario](https://github.com/user-attachments/assets/9f2c568d-fa41-4f8c-bf6f-7d27305187a4) <br /> <br />
-La configuración del bloque signal editor realizada para cumplir con la trayectoria es:
+La configuración del bloque signal editor realizada para cumplir con la trayectoria es: <br /> <br />
+<img src="https://github.com/user-attachments/assets/2a25f036-5415-431b-b677-d5ffc09b065b" alt="Escenario V" width="600">
+<img src="https://github.com/user-attachments/assets/67536101-1e32-4296-9aa7-c0fa4db72a3b" alt="Escenario w" width="600"> <br /> <br />
+Vemos que el robot avanza a una velocidad de 0.2 m/s menos en los momentos en los que se gira. Para saber el tiempo que tiene que estar avanzando he calculado el número de baldosas (cada una de 40 cm) que quiero que haga mi trayectoria y lo he dividido por esa velocidad. En cuanto a los giros he establecido una velocidad angular de pi/4 para que el robot gire 90º en dos segundos. La trayectoria en este caso consta de 5 giros. La puesta en escena queda de la siguiente forma: <br /> <br />
 
-![Escenario V](https://github.com/user-attachments/assets/2a25f036-5415-431b-b677-d5ffc09b065b)
-![Escenario w](https://github.com/user-attachments/assets/67536101-1e32-4296-9aa7-c0fa4db72a3b)
 
  
 
