@@ -11,11 +11,22 @@ Además, tras salir del bloque de Simulink PieroControlado, las velocidades medi
 ![Imagen Odometría](https://github.com/user-attachments/assets/63fac62b-681d-429d-a780-7350b2c588c6) <br /> <br />
 El bloque odrometría se encarga de convertir las velodicades cartesianas que llegan desde los encoders en la posición x,y, además de su orientación. Esto nos permite realizar una estimación de la posición donde se encuentra el robot en el mundo real según se haya desplazado. La formula que usamos es la siguiente (obtenida de las diapositivas de cinemática diferencial del campus virtual): <br /> <br />
 ![imagen fórmula](https://github.com/user-attachments/assets/56894a7b-0294-49a7-9bb1-cb97c834814f) <br /> <br />
-Como vemos en el bloque se simulink, se ha introducido un integrados para convertir las velocidades cartesianas en posición y orientación. Después de la explicación dada, veamos las demostraciones implementadas en nuestro robot real. Primeramente, mostraremos la respuesta ante la consigna mostrada en la primera figura de esta página.
-https://github.com/user-attachments/assets/5c253d81-2d2a-4ebb-9400-9f1d8c8a5f3b 
+Como vemos en el bloque se simulink, se ha introducido un integrados para convertir las velocidades cartesianas en posición y orientación. Después de la explicación dada, veamos las demostraciones implementadas en nuestro robot real. Primeramente, mostraremos la respuesta ante la consigna mostrada en la primera figura de esta página. <br />
 
 
-![Imagen Trayectoria con Scenario](https://github.com/user-attachments/assets/9f2c568d-fa41-4f8c-bf6f-7d27305187a4)
+
+https://github.com/user-attachments/assets/0e2b853a-c042-41aa-8caa-0eae7ec17f4d
+
+<br /> <br />
+Podemos ver que realiza un buen desempeño para la tarea que se exige. Visto esto, podemos pasar a realizar la trayectoria con escenario: <br /> <br />
+![Imagen Trayectoria con Scenario](https://github.com/user-attachments/assets/9f2c568d-fa41-4f8c-bf6f-7d27305187a4) <br /> <br />
+La configuración del bloque signal editor realizada para cumplir con la trayectoria es:
+
+![Escenario V](https://github.com/user-attachments/assets/2a25f036-5415-431b-b677-d5ffc09b065b)
+![Escenario w](https://github.com/user-attachments/assets/67536101-1e32-4296-9aa7-c0fa4db72a3b)
+
+ 
+
 ![Imagen Diagrama de Estados VyW](https://github.com/user-attachments/assets/a03951f8-fd39-4967-9533-8de03d6dbeb4)
 ![Imagen Modelo Completo Con StateFlow](https://github.com/user-attachments/assets/1f72c92e-cc1d-4a70-b453-fc759f406d17)
 ![Imagen Test Para PD orientacion](https://github.com/user-attachments/assets/41c24970-c953-4534-9d68-d0468bf2e59b)
