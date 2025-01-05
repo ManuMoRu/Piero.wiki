@@ -31,6 +31,9 @@ Vemos que el robot avanza a una velocidad de 0.2 m/s menos en los momentos en lo
 
  
 
+https://github.com/user-attachments/assets/31d16be7-5ac3-4ab5-979b-5c9db3a146a8
+
+El desempeño es bastante adecuado, no fueron necesarios muchos intentos menos algún ajuste de la distancia q tenía q recorrer para que se centrará mejor para pasar por las puertas.
 
 
 
