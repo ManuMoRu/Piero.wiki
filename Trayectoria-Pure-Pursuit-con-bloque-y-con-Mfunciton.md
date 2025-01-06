@@ -1,0 +1,7 @@
+![Pure Pursuit con Orientación](https://github.com/user-attachments/assets/11d55b71-1539-4711-b200-ca8c7967805f)
+![Resultado Pure Pursuit con Orientación](https://github.com/user-attachments/assets/487e4c00-3c71-46dc-9aa9-11bc0fcf010b)
+![Pure Pursuit con W](https://github.com/user-attachments/assets/63184f97-afe3-4076-a445-c08920a1b8f6)
+![Resultado Pure Pursuit con W](https://github.com/user-attachments/assets/3bb60482-5427-4013-8a60-5e990d9287f3)
+![Modelo Mfunction](https://github.com/user-attachments/assets/75f7b251-e3dd-4229-bbec-8f6d83b21eee)
+![Código Mfunction](https://github.com/user-attachments/assets/d63eb15f-a2a5-48e5-8734-426f1455e8c3)
+![Trayectoria Mfunction](https://github.com/user-attachments/assets/4ff234b5-5c27-406f-b540-d89801ac0ae6)
