@@ -12,12 +12,20 @@ En velocidad lineal situamos un bloque de constante 0 y un bloque de scope para 
 Nota: En la figura de la derecha la columna que representa nuestro comportamiento es la derecha, correspondiente a block, la otra columna está generada por los parámetros que te da aleatorios al abrir el bloque, pero no han sido implantados evidentemente en el modelo. <br />
 En nuestro caso, hemos usado un PD debido a que no se hacía muy lento usando un controlador tipo P. Además, el efecto derivativo, aunque es pequeño, nos ayuda a hacer la planta mas rápida y nos corrige el régimen transitorio. El resultado al simular es el siguiente: <br /> <br />
 ![Resultado PD ante consigna pi/2](https://github.com/user-attachments/assets/1e4dcea5-1b0b-4047-a15b-3d2d6e6836f5) <br /> <br />
-La planta alcanza los 90 grados sobre los 2 segundos sin sobreoscilar. <br /> <br />
+La planta alcanza los 90 grados sobre los 2 segundos sin sobreoscilar. El modelo para la trayectoria con control de orientación es la siguiente: <br /> <br />
+<img src="https://github.com/user-attachments/assets/e98832f4-d6b5-4995-8a68-0770848e6316" alt="Trayectoria con Orientacion" width="600">
+<img src="https://github.com/user-attachments/assets/13dcf136-252c-49d2-893f-dd63db32c868" alt="Modelo Trayectoria Orientacion" width="600"> <br /> <br /> 
+Hemos adaptado la trayectoria de forma que en lugar de poner donde teníamos que girar y con que velocidad angular, ponemos la orientación que debería de tener nuestro Piero en cada momento. Las condiciones siguen siendo basadas según la realimentación de la pose estimada. Tras la simulación, el resultado es el siguiente: <br /> <br />
+![Simulacion Trayectoria con Orientacion](https://github.com/user-attachments/assets/0fd3b052-8117-4128-be80-fb7c8bf3f8a8) <br /> <br />
+Los problemas que presenta es una sobre oscilación al realizar los giros hacia -90º (los giros que realiza para alcanzar los 0º son más precisos) y que, aunque no sé cual será el motivo, el robot avanza 10 cm en el eje x e y de lo que las condiciones marcan. Aún así, se genera una trayectoria aceptable que al implementarlo físicamente queda de la siguiente forma:
 
-![Pure Pursuit con Orientación](https://github.com/user-attachments/assets/11d55b71-1539-4711-b200-ca8c7967805f)
-![Resultado Pure Pursuit con Orientación](https://github.com/user-attachments/assets/487e4c00-3c71-46dc-9aa9-11bc0fcf010b)
-![Pure Pursuit con W](https://github.com/user-attachments/assets/63184f97-afe3-4076-a445-c08920a1b8f6)
-![Resultado Pure Pursuit con W](https://github.com/user-attachments/assets/3bb60482-5427-4013-8a60-5e990d9287f3)
-![Modelo Mfunction](https://github.com/user-attachments/assets/75f7b251-e3dd-4229-bbec-8f6d83b21eee)
-![Código Mfunction](https://github.com/user-attachments/assets/d63eb15f-a2a5-48e5-8734-426f1455e8c3)
-![Trayectoria Mfunction](https://github.com/user-attachments/assets/4ff234b5-5c27-406f-b540-d89801ac0ae6)
+
+
+https://github.com/user-attachments/assets/d94bdc6d-2954-44bc-aff9-6de172a2771f
+
+El comportamiento es mejorable, realiza los giros bastante rápido por lo que se suele pasar de los 90º, corrige luego quedando orientado de manera aceptable pero no exacta lo que provoca que se tenga un error en régimen permanente que al avanzar varios metros puede llegar a notarse bastante. Aunque a pesar de estos problemas, fue capaz de realizar los 5 giros y llegar a su destino.
+
+ 
+
+
+
