@@ -7,10 +7,13 @@ Como se puede apreciar, es el mismo modelo que el caso anterior pero sustituyend
 En primer lugar, debemos de configurar nuestro controlador, para ello, usaremos una consigna pi/2 para el ajuste: <br /> <br />
 ![Imagen Test Para PD orientacion](https://github.com/user-attachments/assets/41c24970-c953-4534-9d68-d0468bf2e59b) <br /> <br />
 En velocidad lineal situamos un bloque de constante 0 y un bloque de scope para representar como actúa la el controlador para un consigna escalón de pi/2. En el tiempo de simulación usé 4s, más que suficientes para quela planta alcance el régimen estacionario. El ajuste fue el siguiente: <br /> <br />
-![Parametros PD](https://github.com/user-attachments/assets/422b7266-687f-4242-bc73-7274b41d6103)
+<img src="https://github.com/user-attachments/assets/422b7266-687f-4242-bc73-7274b41d6103" alt="Parametros PD" width="600">
+<img src="https://github.com/user-attachments/assets/69541dc2-39a9-4fe8-b41a-7634927f5fd2" alt="Comportamiento PD" width="600"> <br /> <br />
+Nota: En la figura de la derecha la columna que representa nuestro comportamiento es la derecha, correspondiente a block, la otra columna está generada por los parámetros que te da aleatorios al abrir el bloque, pero no han sido implantados evidentemente en el modelo. <br />
+En nuestro caso, hemos usado un PD debido a que no se hacía muy lento usando un controlador tipo P. Además, el efecto derivativo, aunque es pequeño, nos ayuda a hacer la planta mas rápida y nos corrige el régimen transitorio. El resultado al simular es el siguiente: <br /> <br />
+![Resultado PD ante consigna pi/2](https://github.com/user-attachments/assets/1e4dcea5-1b0b-4047-a15b-3d2d6e6836f5) <br /> <br />
+La planta alcanza los 90 grados sobre los 2 segundos sin sobreoscilar. <br /> <br />
 
-
-![Resultado PD ante consigna pi/2](https://github.com/user-attachments/assets/1e4dcea5-1b0b-4047-a15b-3d2d6e6836f5)
 ![Pure Pursuit con Orientación](https://github.com/user-attachments/assets/11d55b71-1539-4711-b200-ca8c7967805f)
 ![Resultado Pure Pursuit con Orientación](https://github.com/user-attachments/assets/487e4c00-3c71-46dc-9aa9-11bc0fcf010b)
 ![Pure Pursuit con W](https://github.com/user-attachments/assets/63184f97-afe3-4076-a445-c08920a1b8f6)
