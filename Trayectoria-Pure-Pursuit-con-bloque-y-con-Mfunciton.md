@@ -19,6 +19,7 @@ El resultado obtenido en simulación con este método es medianamente aceptable,
 https://github.com/user-attachments/assets/06899c3d-66dc-4e80-b7d9-679a85de595e
 
 El primer giro y el tercero los realiza de forma adecuada, el problema ocurre en el segundo giro en el cuál gira demasiado y tiene que volver hacia atrás. Prácticamente hace que el segundo giro continuo al tercero. Además, no era capaz de realizar el cuarto y el quinto giro ya que se desviaba demasiado. <br /> <br />
+# Trayectoria MFunction
 Finalmente, pasamos con el último método de trayectorias antes de implementar la evitación de obstáculos: <br /> <br />
 ![Modelo Mfunction](https://github.com/user-attachments/assets/75f7b251-e3dd-4229-bbec-8f6d83b21eee) <br /> <br />
 Este método intenta replicar el funcionamiento del bloque Pure Pursuit con orientación mediante código, para ello, usaremos una Matlab Function. El código es el siguiente: <br /> <br />
