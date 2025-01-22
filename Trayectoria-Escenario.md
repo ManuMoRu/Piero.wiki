@@ -14,8 +14,10 @@ El bloque odrometría se encarga de convertir las velodicades cartesianas que ll
 Como vemos en el bloque se simulink, se ha introducido un integrados para convertir las velocidades cartesianas en posición y orientación. Después de la explicación dada, veamos las demostraciones implementadas en nuestro robot real. Primeramente, mostraremos la respuesta ante la consigna mostrada en la primera figura de esta página. <br />
 
 
+https://github.com/user-attachments/assets/20ec4bb7-dd68-46c4-83d8-95e063010d6e
 
-https://github.com/user-attachments/assets/0e2b853a-c042-41aa-8caa-0eae7ec17f4d
+
+
 
 <br />
 Podemos ver que realiza un buen desempeño para la tarea que se exige. Visto esto, podemos pasar a realizar la trayectoria con escenario: <br /> <br />
