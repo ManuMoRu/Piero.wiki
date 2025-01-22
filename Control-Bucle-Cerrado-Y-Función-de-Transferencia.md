@@ -32,11 +32,18 @@ El modelo es muy simple ya que solo consta de dos PID, uno para cada rueda, que 
 ![PIDdch](https://github.com/user-attachments/assets/3d702522-7bb4-49c7-b8c3-829055dba485) <br /> <br />
 Hemos conseguido en ambos casos un tiempo de subida de 0.5 segundos y una tiempo de establecimiento de 1 segundo, destacando una gran acción integral en ambos controladores (2130 y 2139 respectivamente) para corregir de manera bastante buena el error en régimen permanente. <br /> <br />
 ![Imagen simulación PID](https://github.com/user-attachments/assets/64ae2e70-4f30-4233-9d57-e905a020bed4) <br /> <br />
-A la hora de simular, vemos que en un segundo aún no ha alcanzado la consigna por muy poco, pero a partir de 1.5 segundos esta se alcanza y permanece sin ningún error por lo que hemos comentado anteriormente de la acción integral. Este modelo es muy importante porque será el que usemos en todos los modelos de las trayectorias para transformar la velocidad de cada rueda en PWM y luego, mediante el modelo hecho o mediante los encoders (dependiendo de si estamos simulando o implementado en el hardware) saber cuál es la velocidad que se ha conseguido, permitiendo calcular el error con la consigna y deseada o calcular la pose de donde estamos (para ello usaremos unos bloques que permiten esté calculo, teniendo como entrada lo que le mande este bloque).
+A la hora de simular, vemos que en un segundo aún no ha alcanzado la consigna por muy poco, pero a partir de 1.5 segundos esta se alcanza y permanece sin ningún error por lo que hemos comentado anteriormente de la acción integral. Este modelo es muy importante porque será el que usemos en todos los modelos de las trayectorias para transformar la velocidad de cada rueda en PWM y luego, mediante el modelo hecho o mediante los encoders (dependiendo de si estamos simulando o implementado en el hardware) saber cuál es la velocidad que se ha conseguido, permitiendo calcular el error con la consigna y deseada o calcular la pose de donde estamos (para ello usaremos unos bloques que permiten esté calculo, teniendo como entrada lo que le mande este bloque). 
+
+
+
+https://github.com/user-attachments/assets/20e2f52d-fc03-4f2b-b32d-aacfb29b3dd4
 
 
 
 
+
+
+https://github.com/user-attachments/assets/54faf4a6-6043-458a-a5a1-eda2660a1508
 
 
  
