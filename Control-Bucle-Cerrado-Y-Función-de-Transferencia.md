@@ -15,12 +15,30 @@ Tenemos dos opciones de planta, una será activada durante la simulación y otra
 Funciona de manera que el bloque seleccionará la entrada 1 en caso de que se simule (empleando el bloque de PieroModel) y la entrada 2 (Sub_PieroHW) cuando se genere el código para implementarlo en hardware. El bloque del camino dos, lo hemos comentado con el bucle abierto pero veamos el bloque del camino 1, el cual si es nuevo. <br /> <br />
 ![image](https://github.com/user-attachments/assets/d4a0477b-dc2d-4d54-a3ce-5b37bb687fe0) <br /> <br />
 Este bloque solo contiene la función de transferencia de cada rueda que hemos realizado para nuestro modelo. Para realizar la función de transferencia hemos usado la extensión system identification con la ayuda de los datos obtenidos del modelo pulsomotor y que guardamos en un workspace. La configuración es la siguiente: <br /> <br />
-![image](https://github.com/user-attachments/assets/78dcd5f8-0133-4a9c-a9ef-03c2033eb486) <br /> <br />
-Introducimos los datos, la entrada es el PWM y la salida es la columna velocidad según la rueda que estemos tratando. Luego, recortamos estas señales para quedarnos con un único pulso de los dos (mediante un "preprocess-->Selec range") y ya pasamos a realizar el modelo mediante "Estimate-->Transfer Function Model". Una vez seleccionada está opción, debemos de realizar los siguientes ajustes: <br /> <br />
+![image](https://github.com/user-attachments/assets/2a8d67a6-0cce-4e40-b27c-cb5677b9db29) <br /> <br />
+Introducimos los datos, la entrada es el PWM y la salida es la columna velocidad según la rueda que estemos tratando. Luego, recortamos estas señales para quedarnos con un único pulso de los dos (mediante un "preprocess-->Selec range"): <br /> <br /> 
+![image](https://github.com/user-attachments/assets/d76ee675-88f2-4856-b8bd-3c78585d0054) 
+![image](https://github.com/user-attachments/assets/b5f35c1c-896c-4d33-999c-305de1209295) <br /> <br />
+
+Pasamos a realizar el modelo mediante "Estimate-->Transfer Function Model". Una vez seleccionada está opción, debemos de realizar la siguiente configuración: <br /> <br />
 ![image](https://github.com/user-attachments/assets/4d5aac60-9562-4b66-90a5-9cd082ddaa50) <br /> <br />
-En mi caso, tras probar con varios tipos de sistemas, elegí quedarme con 2 polos y ningún 0 a pesar de que era un poco menos preciso (aún así es una aproximación bastante alta) que la función de transferencia con dos polos y un cero ya que luego vamos a introducir un PID y ese cero podría hacer más difícil el control. <br /> <br />
-<img src="https://github.com/user-attachments/assets/4fa0ef6b-a6de-4495-aa8d-3dab689b80da" alt="Imagen Fizq20" width="500"> 
-<img src="https://github.com/user-attachments/assets/0fa11ebc-faea-4eea-933c-66a91055daf3" alt="Imagen Fizq21" width="500"> <br /> <br />
+Probamos con varios tipos de sistema para ver cual realiza una mejor aproximación. Compararemos un polo, dos polos y dos polos con un cero: <br /> <br />
+### RUEDA IZQUIERDA:
+<img src="https://github.com/user-attachments/assets/d6ed7323-f91f-4706-bf32-79a2cf0437e6" alt="Imagen Fizq20" width="500"> 
+<img src="https://github.com/user-attachments/assets/11540832-0579-421f-bc9f-b21826cde503" alt="Imagen Fizq20" width="500"> 
+<img src="https://github.com/user-attachments/assets/41c9bcaf-51f3-4d6a-9587-f390a5ce019b" alt="Imagen Fizq20" width="500"> 
+<img src="https://github.com/user-attachments/assets/4efcb5ac-1193-4475-a1d5-c92e82871629" alt="Imagen Fizq20" width="500"> <br /> <br />
+
+### RUEDA DERECHA:
+<img src="https://github.com/user-attachments/assets/242f3c32-08d8-4348-9bda-c0a00ca18022" alt="Imagen Fizq20" width="500"> 
+<img src="https://github.com/user-attachments/assets/e1dd0afb-c3ce-458e-9d3e-a5edf9398385" alt="Imagen Fizq20" width="500"> 
+<img src="https://github.com/user-attachments/assets/2182512c-139b-4403-b6fb-c8d2d621802c" alt="Imagen Fizq20" width="500"> 
+<img src="https://github.com/user-attachments/assets/f80ddfc4-71aa-4abc-a27e-c48dae66cf79" alt="Imagen Fizq20" width="500"> <br /> <br />
+
+
+
+Elegí quedarme con 2 polos (en ambas ruedas) y ningún 0 a pesar de que era un poco menos preciso (aún así es una aproximación bastante alta) que la función de transferencia con dos polos y un cero ya que luego vamos a introducir un PID y ese cero podría hacer más difícil el control. La opción de un solo polo la he descartado porque es menos precisa que la de dos polos. <br /> <br />
+
 Tras realizar el mismo proceso con ambas ruedas pasamos esta aproximación a workspace, el cual nos indica los valores de su numerador y de su denominador. Para implementarlo en Simulink, usaremos el bloque discrete filter con los siguientes ajustes: <br /> <br />
 <img src="https://github.com/user-attachments/assets/e9e94341-b22d-4a59-bd02-16f233204ae8" alt="Imagen Fizq definitiva" width="500"> 
 <img src="https://github.com/user-attachments/assets/7d83efe6-aff6-4a15-b6e9-df2813093f0e" alt="Imagen Fdch definitiva" width="500"> 
